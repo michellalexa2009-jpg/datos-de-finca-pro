@@ -113,4 +113,4 @@ Consulta `taller/CHECKLIST_ENTREGA.md` antes de subir tu actividad.
 
 ## Autor
 
-- Juan Villamil
+michell martinez
